@@ -1,0 +1,17 @@
+name	type	units
+FC1	EEG	uV
+FC2	EEG	uV
+C3	EEG	uV
+Cz	EEG	uV
+C4	EEG	uV
+CP1	EEG	uV
+CP2	EEG	uV
+P3	EEG	uV
+Pz	EEG	uV
+P4	EEG	uV
+P7	EEG	uV
+P8	EEG	uV
+POz	EEG	uV
+O1	EEG	uV
+Oz	EEG	uV
+O2	EEG	uV

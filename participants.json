@@ -1,0 +1,9 @@
+{
+  "lighting_condition": {
+    "Description": "Office lighting condition during recording",
+    "Levels": {
+      "natural_light": "Office location with natural light (Subjects 1-5)",
+      "artificial_light": "Office location with artificial light (Subjects 6-10)"
+    }
+  }
+}

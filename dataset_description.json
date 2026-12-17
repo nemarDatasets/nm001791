@@ -1,0 +1,21 @@
+{
+  "Name": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Noble, Sandra-Carina",
+    "Ward, Tomas",
+    "Ringwood, John"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.13870023",
+      "Version": "10.5281/zenodo.13870023"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}

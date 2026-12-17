@@ -1,0 +1,7 @@
+name	type	units
+P3	EEG	uV
+Pz	EEG	uV
+P4	EEG	uV
+POz	EEG	uV
+O1	EEG	uV
+O2	EEG	uV

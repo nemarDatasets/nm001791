@@ -1,0 +1,26 @@
+# EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets
+
+## Overview
+This dataset contains raw EEG recordings from 10 participants (`sub-01` through `sub-10`) who completed a P300 speller task using four different electrode sets (`4`, `6`, `8`, and `16` channels) at 500 Hz.
+
+## Source & License
+- **Source:** https://doi.org/10.5281/zenodo.13870023 (Version `10.5281/zenodo.13870023`)
+- **Authors:** Noble, Sandra-Carina; Ward, Tomas; Ringwood, John
+- **License:** CC-BY-4.0
+
+## Ethics
+No ethics committee approval or IRB number is stated in the upstream Zenodo record (`10.5281/zenodo.13870023`).
+
+## Experimental Design & Label Key
+- `acq-4ch`: Pz, POz, P7, P8
+- `acq-6ch`: Pz, POz, P3, P4, O1, O2
+- `acq-8ch`: Cz, Pz, POz, P3, P4, O1, O2, Oz
+- `acq-16ch`: FC1, FC2, C3, C4, Cz, CP1, CP2, Pz, POz, P3, P4, P7, P8, O1, O2, Oz
+- `run-01`: 3 flashes per row/column (`run-3-raw-*.mat` upstream)
+- `run-02`: 5 flashes per row/column (`run-5-raw-*.mat` upstream)
+- `run-03`: 10 flashes per row/column (`run-10-raw-*.mat` upstream)
+- `lighting_condition` in `participants.tsv`: `natural_light` (`sub-01` to `sub-05`), `artificial_light` (`sub-06` to `sub-10`).
+
+## File Reconciliation
+- Converted: 120 raw `.mat` EEG runs (10 subjects x 4 electrode sets x 3 runs) to BrainVision format (`.vhdr`, `.vmrk`, `.eeg`).
+- Omitted: `.ov` OpenViBE duplicates of the same runs, `calibration-signal*.ov` calibration files, `.cfg` classifier/spatial-filter config files, and `log.txt`.
