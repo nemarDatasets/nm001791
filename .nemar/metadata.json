@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Noble, Sandra-Carina": {
+      "orcid": "0000-0002-0649-5441"
+    },
+    "Ward, Tomas": {
+      "orcid": "0000-0002-6173-6607"
+    },
+    "Ringwood, John": {
+      "orcid": "0000-0003-0395-7943"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13870023",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001791",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001791",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "201 MB (242 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings from 10 participants performing a P300 speller task using four different electrode configurations (4, 6, 8, and 16 channels) sampled at 500 Hz. Each configuration was recorded across three runs with 3, 5, and 10 flashes per row/column, enabling within-subject comparison of speller performance across electrode sets. Participants were split between natural and artificial lighting conditions.",
+  "methods_description": "EEG was recorded at 500 Hz from 10 participants using four electrode sets (4, 6, 8, 16 channels) covering central, parietal, and occipital sites. Each set was used for three P300 speller runs with 3, 5, or 10 flashes per row/column. Original .mat files were converted to BrainVision format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300 speller"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "electrode montage"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "9b52f35c7b9eac4738ff6853633fa876497ef7efffed1b5e579e112e8195424c"
+}
