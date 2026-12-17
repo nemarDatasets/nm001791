@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T10:39:32+00:00",
-  "dataset_id": "zenodo_13870023.claim-dfv2-1",
+  "generated_at": "2026-12-17T14:56:58+00:00",
+  "dataset_id": "nm001791",
   "dataset_title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -209,7 +209,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T103917Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145651Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -227,30 +227,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "cf1277de6a033c45",
+      "cache_root": "49ffc349af61328e",
       "complete": true
     },
-    "generated_at": "2026-12-16T10:39:17+00:00",
-    "invocation_id": "a5a677bc1a794949ad5d325dd5e62b67",
+    "generated_at": "2026-12-17T14:56:51+00:00",
+    "invocation_id": "a6e11a245a734e92ba117132ae79018a",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00026085972785949707,
-        "overview": 0.0017785131931304932,
-        "data_volume": 0.013181105256080627,
-        "study_overview": 0.5021740347146988,
-        "sensor3d": 0.00012455880641937256,
-        "events": 0.08333440124988556,
-        "evoked": 4.634261131286621e-06,
-        "decoding": 2.3990869522094727e-06,
-        "drop_grid": 2.3543834686279297e-06,
-        "encoding": 2.3543834686279297e-06,
-        "connectivity": 1.519918441772461e-06,
-        "config": 0.00509093701839447,
-        "runtime": 0.00012011826038360596
+        "verdict": 0.00022064149379730225,
+        "overview": 0.0015936046838760376,
+        "data_volume": 0.009823232889175415,
+        "study_overview": 0.5005547851324081,
+        "sensor3d": 0.00011199712753295898,
+        "events": 0.08329461514949799,
+        "evoked": 3.039836883544922e-06,
+        "decoding": 2.7120113372802734e-06,
+        "drop_grid": 1.7434358596801758e-06,
+        "encoding": 1.7136335372924805e-06,
+        "connectivity": 1.817941665649414e-06,
+        "config": 0.005057543516159058,
+        "runtime": 0.0001322925090789795
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -258,7 +258,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T10:39:17+00:00",
+      "recorded_at": "2026-12-17T14:56:51+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -266,19 +266,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 8.802708074450493,
-      "accounted_s": 8.676751643419266,
-      "overhead_s": 0.1259564310312271,
+      "total_s": 2.7157266438007355,
+      "accounted_s": 2.5234861820936203,
+      "overhead_s": 0.19224046170711517,
       "phases": {
-        "events loading (Study.run)": 7.905994191765785,
-        "events url map": 0.10105273127555847,
-        "figures build": 0.003149285912513733,
-        "verdict": 0.0012850761413574219,
-        "report + figures": 0.6652703583240509
+        "events loading (Study.run)": 1.779283344745636,
+        "events url map": 0.07794483006000519,
+        "figures build": 0.0026933997869491577,
+        "verdict": 0.0012203007936477661,
+        "report + figures": 0.6623443067073822
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T103917Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145651Z_validation.single.html"
   },
   "failures": []
 }
