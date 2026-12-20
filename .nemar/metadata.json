@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
+  "description": "Raw EEG recordings from 10 participants performing a P300 speller task with four electrode configurations (4, 6, 8, and 16 channels), recorded at 500 Hz. Each participant completed three runs per configuration, with 3, 5, or 10 flashes per row/column. Participants were split across natural and artificial lighting conditions, enabling a within-subjects comparison of electrode set effects on P300 speller performance.",
+  "methods_description": "Participants completed a P300 speller task with four electrode sets (4, 6, 8, 16 channels) sampled at 500 Hz. Each configuration had three runs with 3, 5, or 10 flashes per row/column. Five participants were recorded under natural light and five under artificial light. Raw .mat recordings were converted to BrainVision format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Noble, Sandra-Carina": {
       "orcid": "0000-0002-0649-5441"
@@ -12,6 +17,29 @@
       "orcid": "0000-0003-0395-7943"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "P300 speller"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "electrode configuration"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.13870023",
@@ -27,16 +55,18 @@
       "identifier": "https://nemar.org/dataset/nm001791",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/embc53108.2024.10782158",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "201 MB (242 files)"
   ],
@@ -47,26 +77,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw EEG recordings from 10 participants performing a P300 speller task using four different electrode configurations (4, 6, 8, and 16 channels) sampled at 500 Hz. Each configuration was recorded across three runs with 3, 5, and 10 flashes per row/column, enabling within-subject comparison of speller performance across electrode sets. Participants were split between natural and artificial lighting conditions.",
-  "methods_description": "EEG was recorded at 500 Hz from 10 participants using four electrode sets (4, 6, 8, 16 channels) covering central, parietal, and occipital sites. Each set was used for three P300 speller runs with 3, 5, or 10 flashes per row/column. Original .mat files were converted to BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "P300 speller"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "electrode montage"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "9b52f35c7b9eac4738ff6853633fa876497ef7efffed1b5e579e112e8195424c"
+  "source_hash": "47a41d07cf7517f2921920da420c68778e431eb80a014a7b8353eca6e2084147"
 }
