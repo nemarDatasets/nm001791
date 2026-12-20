@@ -10,12 +10,18 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.5281/zenodo.13870023",
-      "Version": "10.5281/zenodo.13870023"
+      "DOI": "10.5281/zenodo.13870023",
+      "URL": "https://zenodo.org/records/13870023",
+      "Version": "1"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
-  ]
+    "Approved by the Maynooth University Biomedical and Life Sciences Research Ethics Sub-Committee (BSRESC-2023-36713); written informed consent was obtained from all participants (Noble, Ward, & Ringwood, IEEE EMBC 2024, doi:10.1109/embc53108.2024.10782158)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.13870023",
+    "https://doi.org/10.1109/embc53108.2024.10782158"
+  ],
+  "HowToAcknowledge": "Please cite Noble, Ward, & Ringwood, \"EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets\" (Zenodo, https://doi.org/10.5281/zenodo.13870023) and the associated IEEE EMBC 2024 paper (https://doi.org/10.1109/embc53108.2024.10782158)."
 }

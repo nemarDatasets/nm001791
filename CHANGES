@@ -1,2 +1,6 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Replaced placeholder ethics exemption with Maynooth University Biomedical and Life Sciences Research Ethics Sub-Committee approval (BSRESC-2023-36713) from companion IEEE EMBC 2024 paper (doi:10.1109/embc53108.2024.10782158).
+  - Pinned SourceDatasets[0].Version to "1" (bare DOI 10.5281/zenodo.13870023), wrote official CC-BY-4.0 LICENSE text, renamed README to README.md with File layout section, and bumped Version to 1.0.1.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from Zenodo record 10.5281/zenodo.13870023.

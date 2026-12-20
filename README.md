@@ -4,12 +4,13 @@
 This dataset contains raw EEG recordings from 10 participants (`sub-01` through `sub-10`) who completed a P300 speller task using four different electrode sets (`4`, `6`, `8`, and `16` channels) at 500 Hz.
 
 ## Source & License
-- **Source:** https://doi.org/10.5281/zenodo.13870023 (Version `10.5281/zenodo.13870023`)
+- **Source:** https://zenodo.org/records/13870023 (`doi:10.5281/zenodo.13870023`, Version `1`)
+- **Associated Publication:** https://doi.org/10.1109/embc53108.2024.10782158
 - **Authors:** Noble, Sandra-Carina; Ward, Tomas; Ringwood, John
 - **License:** CC-BY-4.0
 
 ## Ethics
-No ethics committee approval or IRB number is stated in the upstream Zenodo record (`10.5281/zenodo.13870023`).
+Approved by the Maynooth University Biomedical and Life Sciences Research Ethics Sub-Committee (`BSRESC-2023-36713`), with written informed consent obtained from all participants (Noble, Ward, & Ringwood, IEEE EMBC 2024, `doi:10.1109/embc53108.2024.10782158`).
 
 ## Experimental Design & Label Key
 - `acq-4ch`: Pz, POz, P7, P8
@@ -24,3 +25,13 @@ No ethics committee approval or IRB number is stated in the upstream Zenodo reco
 ## File Reconciliation
 - Converted: 120 raw `.mat` EEG runs (10 subjects x 4 electrode sets x 3 runs) to BrainVision format (`.vhdr`, `.vmrk`, `.eeg`).
 - Omitted: `.ov` OpenViBE duplicates of the same runs, `calibration-signal*.ov` calibration files, `.cfg` classifier/spatial-filter config files, and `log.txt`.
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, experimental design, electrode set key, ethics, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: official CC-BY-4.0 license text.
+- `participants.tsv` / `participants.json`: participant table (10 participants with `lighting_condition`).
+- `sub-01/eeg/` .. `sub-10/eeg/`: 120 continuous BrainVision EEG recordings (10 participants × 4 electrode configurations [4, 6, 8, 16 channels] × 3 runs, 500 Hz) with sidecars, channel tables, and event tables.
+- `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
