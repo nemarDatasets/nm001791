@@ -24,6 +24,7 @@ Approved by the Maynooth University Biomedical and Life Sciences Research Ethics
 
 ## File Reconciliation
 - Converted: 120 raw `.mat` EEG runs (10 subjects x 4 electrode sets x 3 runs) to BrainVision format (`.vhdr`, `.vmrk`, `.eeg`).
+- Events: all 120 `*_events.tsv` files map all 25 OpenViBE / BioSig GDF numeric `value` codes 1-to-1 to standardized `trial_type` stimulation identifiers (`OVTK_StimulationId_ExperimentStart`/`Stop`, `SegmentStart`/`Stop`, `TrialStart`/`Stop`, `RestStart`/`Stop`, `VisualStimulationStart`/`Stop`, `Label_01`..`Label_0C`, `Target`/`NonTarget`, and `OVTK_GDF_Incorrect`), documented in root `task-p300speller_events.json`.
 - Omitted: `.ov` OpenViBE duplicates of the same runs, `calibration-signal*.ov` calibration files, `.cfg` classifier/spatial-filter config files, and `log.txt`.
 
 ## File layout
@@ -33,5 +34,6 @@ Approved by the Maynooth University Biomedical and Life Sciences Research Ethics
 - `CHANGES`: release version history.
 - `LICENSE`: official CC-BY-4.0 license text.
 - `participants.tsv` / `participants.json`: participant table (10 participants with `lighting_condition`).
+- `task-p300speller_events.json`: event sidecar documenting `trial_type` and numeric `value` codes across all 120 runs.
 - `sub-01/eeg/` .. `sub-10/eeg/`: 120 continuous BrainVision EEG recordings (10 participants × 4 electrode configurations [4, 6, 8, 16 channels] × 3 runs, 500 Hz) with sidecars, channel tables, and event tables.
 - `derivatives/neuralreport/`: automated NeuralReport quality-control summary.

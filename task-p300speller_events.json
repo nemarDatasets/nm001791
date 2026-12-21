@@ -1,0 +1,70 @@
+{
+  "onset": {
+    "Description": "Event onset time relative to recording start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration recorded in OpenViBE stimulation stream.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "OpenViBE / BioSig GDF stimulation identifier corresponding 1-to-1 to the integer value column.",
+    "Levels": {
+      "OVTK_GDF_Incorrect": "BioSig/OpenViBE GDF stimulation 0x0382 (OVTK_GDF_Incorrect: target missed / task not reached / incorrect classification).",
+      "OVTK_StimulationId_ExperimentStart": "OpenViBE stimulation 0x00008001: Experiment start.",
+      "OVTK_StimulationId_ExperimentStop": "OpenViBE stimulation 0x00008002: Experiment stop.",
+      "OVTK_StimulationId_SegmentStart": "OpenViBE stimulation 0x00008003: Segment start.",
+      "OVTK_StimulationId_SegmentStop": "OpenViBE stimulation 0x00008004: Segment stop.",
+      "OVTK_StimulationId_TrialStart": "OpenViBE stimulation 0x00008005: Trial start.",
+      "OVTK_StimulationId_TrialStop": "OpenViBE stimulation 0x00008006: Trial stop.",
+      "OVTK_StimulationId_RestStart": "OpenViBE stimulation 0x00008009: Rest / pre-trial cue interval start.",
+      "OVTK_StimulationId_RestStop": "OpenViBE stimulation 0x0000800a: Rest / pre-trial cue interval stop.",
+      "OVTK_StimulationId_VisualStimulationStart": "OpenViBE stimulation 0x0000800b: Visual stimulation flash start.",
+      "OVTK_StimulationId_VisualStimulationStop": "OpenViBE stimulation 0x0000800c: Visual stimulation flash stop.",
+      "OVTK_StimulationId_Label_01": "OpenViBE stimulation 0x00008101: P300 speller matrix row/column label 01.",
+      "OVTK_StimulationId_Label_02": "OpenViBE stimulation 0x00008102: P300 speller matrix row/column label 02.",
+      "OVTK_StimulationId_Label_03": "OpenViBE stimulation 0x00008103: P300 speller matrix row/column label 03.",
+      "OVTK_StimulationId_Label_04": "OpenViBE stimulation 0x00008104: P300 speller matrix row/column label 04.",
+      "OVTK_StimulationId_Label_05": "OpenViBE stimulation 0x00008105: P300 speller matrix row/column label 05.",
+      "OVTK_StimulationId_Label_06": "OpenViBE stimulation 0x00008106: P300 speller matrix row/column label 06.",
+      "OVTK_StimulationId_Label_07": "OpenViBE stimulation 0x00008107: P300 speller matrix row/column label 07.",
+      "OVTK_StimulationId_Label_08": "OpenViBE stimulation 0x00008108: P300 speller matrix row/column label 08.",
+      "OVTK_StimulationId_Label_09": "OpenViBE stimulation 0x00008109: P300 speller matrix row/column label 09.",
+      "OVTK_StimulationId_Label_0A": "OpenViBE stimulation 0x0000810a: P300 speller matrix row/column label 10 (0A).",
+      "OVTK_StimulationId_Label_0B": "OpenViBE stimulation 0x0000810b: P300 speller matrix row/column label 11 (0B).",
+      "OVTK_StimulationId_Label_0C": "OpenViBE stimulation 0x0000810c: P300 speller matrix row/column label 12 (0C).",
+      "OVTK_StimulationId_Target": "OpenViBE stimulation 0x00008205: Target stimulus flash.",
+      "OVTK_StimulationId_NonTarget": "OpenViBE stimulation 0x00008206: Non-target stimulus flash."
+    }
+  },
+  "value": {
+    "Description": "Numeric OpenViBE / BioSig GDF stimulation integer code from the .vmrk Stimulus markers.",
+    "Levels": {
+      "898": "OVTK_GDF_Incorrect: BioSig/OpenViBE GDF stimulation 0x0382 (OVTK_GDF_Incorrect: target missed / task not reached / incorrect classification).",
+      "32769": "OVTK_StimulationId_ExperimentStart: OpenViBE stimulation 0x00008001: Experiment start.",
+      "32770": "OVTK_StimulationId_ExperimentStop: OpenViBE stimulation 0x00008002: Experiment stop.",
+      "32771": "OVTK_StimulationId_SegmentStart: OpenViBE stimulation 0x00008003: Segment start.",
+      "32772": "OVTK_StimulationId_SegmentStop: OpenViBE stimulation 0x00008004: Segment stop.",
+      "32773": "OVTK_StimulationId_TrialStart: OpenViBE stimulation 0x00008005: Trial start.",
+      "32774": "OVTK_StimulationId_TrialStop: OpenViBE stimulation 0x00008006: Trial stop.",
+      "32777": "OVTK_StimulationId_RestStart: OpenViBE stimulation 0x00008009: Rest / pre-trial cue interval start.",
+      "32778": "OVTK_StimulationId_RestStop: OpenViBE stimulation 0x0000800a: Rest / pre-trial cue interval stop.",
+      "32779": "OVTK_StimulationId_VisualStimulationStart: OpenViBE stimulation 0x0000800b: Visual stimulation flash start.",
+      "32780": "OVTK_StimulationId_VisualStimulationStop: OpenViBE stimulation 0x0000800c: Visual stimulation flash stop.",
+      "33025": "OVTK_StimulationId_Label_01: OpenViBE stimulation 0x00008101: P300 speller matrix row/column label 01.",
+      "33026": "OVTK_StimulationId_Label_02: OpenViBE stimulation 0x00008102: P300 speller matrix row/column label 02.",
+      "33027": "OVTK_StimulationId_Label_03: OpenViBE stimulation 0x00008103: P300 speller matrix row/column label 03.",
+      "33028": "OVTK_StimulationId_Label_04: OpenViBE stimulation 0x00008104: P300 speller matrix row/column label 04.",
+      "33029": "OVTK_StimulationId_Label_05: OpenViBE stimulation 0x00008105: P300 speller matrix row/column label 05.",
+      "33030": "OVTK_StimulationId_Label_06: OpenViBE stimulation 0x00008106: P300 speller matrix row/column label 06.",
+      "33031": "OVTK_StimulationId_Label_07: OpenViBE stimulation 0x00008107: P300 speller matrix row/column label 07.",
+      "33032": "OVTK_StimulationId_Label_08: OpenViBE stimulation 0x00008108: P300 speller matrix row/column label 08.",
+      "33033": "OVTK_StimulationId_Label_09: OpenViBE stimulation 0x00008109: P300 speller matrix row/column label 09.",
+      "33034": "OVTK_StimulationId_Label_0A: OpenViBE stimulation 0x0000810a: P300 speller matrix row/column label 10 (0A).",
+      "33035": "OVTK_StimulationId_Label_0B: OpenViBE stimulation 0x0000810b: P300 speller matrix row/column label 11 (0B).",
+      "33036": "OVTK_StimulationId_Label_0C: OpenViBE stimulation 0x0000810c: P300 speller matrix row/column label 12 (0C).",
+      "33285": "OVTK_StimulationId_Target: OpenViBE stimulation 0x00008205: Target stimulus flash.",
+      "33286": "OVTK_StimulationId_NonTarget: OpenViBE stimulation 0x00008206: Non-target stimulus flash."
+    }
+  }
+}
