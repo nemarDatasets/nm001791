@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
-  "description": "Raw EEG recordings from 10 participants performing a P300 speller task with four electrode configurations (4, 6, 8, and 16 channels), recorded at 500 Hz. Each participant completed three runs per configuration, with 3, 5, or 10 flashes per row/column. Participants were split across natural and artificial lighting conditions, enabling a within-subjects comparison of electrode set effects on P300 speller performance.",
-  "methods_description": "Participants completed a P300 speller task with four electrode sets (4, 6, 8, 16 channels) sampled at 500 Hz. Each configuration had three runs with 3, 5, or 10 flashes per row/column. Five participants were recorded under natural light and five under artificial light. Raw .mat recordings were converted to BrainVision format.",
+  "description": "Raw EEG recordings from 10 participants performing a P300 speller task with four different electrode sets (4, 6, 8, and 16 channels) sampled at 500 Hz. Each participant completed three runs per electrode set, with 3, 5, or 10 flashes per row/column. Participants were split between natural and artificial lighting conditions. The dataset supports comparisons of P300 speller performance and signal quality across electrode configurations.",
+  "methods_description": "EEG was recorded at 500 Hz from 10 participants using four electrode configurations (4, 6, 8, 16 channels) during a P300 speller task, with three runs per configuration (3, 5, and 10 flashes per row/column). Recordings were made under natural or artificial lighting. Events were stored as OpenViBE stimulation codes, and the original .mat files were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "electrode configuration"
+      "term": "electrode montage"
     },
     {
       "term": "event-related potentials"
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "47a41d07cf7517f2921920da420c68778e431eb80a014a7b8353eca6e2084147"
+  "source_hash": "747b7836f2f561f7def148a4ba38f2a026d2949cbe9a18f18b01ddebd2c30d40"
 }
