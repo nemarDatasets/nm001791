@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets",
-  "description": "Raw EEG recordings from 10 participants performing a P300 speller task with four electrode configurations (4, 6, 8 and 16 channels) sampled at 500 Hz. Each configuration was recorded in three runs with 3, 5 and 10 flashes per row/column. Participants were split between natural and artificial lighting conditions, enabling comparison of electrode montage effects on speller performance and signal quality.",
-  "methods_description": "Each of 10 participants completed a P300 speller task with four electrode sets (4, 6, 8, 16 channels) across three runs with 3, 5, or 10 flashes per row/column. EEG was recorded at 500 Hz using OpenViBE stimulation codes. Five participants were recorded under natural light and five under artificial light. Raw .mat files were converted to BrainVision format.",
+  "description": "Raw EEG recordings from 10 participants performing a P300 speller task with four electrode configurations (4, 6, 8, and 16 channels) in a within-subjects design. Each configuration was recorded across three runs with 3, 5, and 10 flashes per row/column at 500 Hz. Participants were tested under natural or artificial lighting. The data support research on how electrode montage and environment affect P300 speller performance and signal quality.",
+  "methods_description": "EEG was recorded at 500 Hz from 10 participants using four electrode sets (4, 6, 8, 16 channels) in a P300 speller task. Each set had three runs with 3, 5, and 10 flashes per row/column. Lighting condition was natural for sub-01 to sub-05 and artificial for sub-06 to sub-10. Original .mat files were converted to BrainVision format with OpenViBE stimulation codes mapped to standardized event labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,16 @@
       "term": "EEG"
     },
     {
+      "term": "P300"
+    },
+    {
       "term": "P300 speller"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "electrode montage"
@@ -74,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fcab07ebcc1c0d2f6f022fb8663f4a9d7e709b6e4dfa45a011f07c20886d66da"
+  "source_hash": "6501f2829c108a7b72d09c7f759414c2029acb98db68d352c29f17a2f5a877ae"
 }
