@@ -23,5 +23,6 @@
     "https://doi.org/10.5281/zenodo.13870023",
     "https://doi.org/10.1109/embc53108.2024.10782158"
   ],
-  "HowToAcknowledge": "Please cite Noble, Ward, & Ringwood, \"EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets\" (Zenodo, https://doi.org/10.5281/zenodo.13870023) and the associated IEEE EMBC 2024 paper (https://doi.org/10.1109/embc53108.2024.10782158)."
+  "HowToAcknowledge": "Please cite Noble, Ward, & Ringwood, \"EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets\" (Zenodo, https://doi.org/10.5281/zenodo.13870023) and the associated IEEE EMBC 2024 paper (https://doi.org/10.1109/embc53108.2024.10782158).",
+  "DatasetDOI": "10.82901/nemar.nm001791"
 }
