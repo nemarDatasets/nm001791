@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001791-blue)](https://doi.org/10.82901/nemar.nm001791)
+
 # EEG Data from a Within-Subjects Study Comparing P300 Speller Performance with Different Electrode Sets
 
 ## Overview
